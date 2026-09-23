@@ -174,3 +174,31 @@ sequenceDiagram
     Synapse->>Fan: Renders Floating Confirmation Toast ("Language Synced: తెలుగు")
 ```
 
+---
+
+## 📐 Complete 20 Architectural & Animation Flow SVG Diagrams
+
+| # | Diagram Name | Animated SVG Asset | Key Technical Scope |
+|---|---|---|---|
+| **1** | **High-Level 3D System Topology & Ingestion Pipeline** | [`aura_3d_system_topology.svg`](aura_3d_system_topology.svg) | 4-tier isometric 3D stack with vertical laser conduits |
+| **2** | **Multimodal Real-Time Play-by-Play Sequence** | [`aura_diag2_multimodal_sequence.svg`](aura_diag2_multimodal_sequence.svg) | Sub-15ms edge verification, PINN trajectory & 6-lang TTS |
+| **3** | **Reinforcement Learning Bellman Optimization Loop** | [`aura_diag3_rl_bellman.svg`](aura_diag3_rl_bellman.svg) | MDP cricket environment, Q-policy iteration, 5 strategic actions |
+| **4** | **Computer Vision Dynamic 9:16 Auto-Framing Pipeline** | [`aura_diag4_cv_autoframing.svg`](aura_diag4_cv_autoframing.svg) | YOLO-Pose / BlazePose tracking, dynamic saliency, <45s reel |
+| **5** | **Zero-Trust Telemetry Anti-Tamper & Cryptographic Shield** | [`aura_diag5_zerotrust_shield.svg`](aura_diag5_zerotrust_shield.svg) | HMAC-SHA256 signature verification, constant-time compare |
+| **6** | **Adversarial Prompt Injection & LLM Guardrail State Machine** | [`aura_diag6_prompt_guardrails.svg`](aura_diag6_prompt_guardrails.svg) | Regex jailbreak scan, semantic risk score, SOC quarantine |
+| **7** | **Micro-Sponsorship Token Economy & Grassroots Distribution** | [`aura_diag7_token_economy.svg`](aura_diag7_token_economy.svg) | 85% direct athlete grant, 15% ICC Future Stars fund |
+| **8** | **2D Dynamic Cricket Pitch & Fielder Positioning Engine** | [`aura_diag8_pitch_coordinates.svg`](aura_diag8_pitch_coordinates.svg) | Polar-to-Cartesian field mapping, 30-yd ring, 360° radar |
+| **9** | **Multilingual Neural Speech & Dialect Synthesis Pipeline** | [`aura_diag9_multilingual_speech.svg`](aura_diag9_multilingual_speech.svg) | 6 parallel speech tracks (Telugu, Tamil, Hindi, En, Es, Ar) |
+| **10** | **Win-Probability & Momentum Neural Network Architecture** | [`aura_diag10_win_probability_nn.svg`](aura_diag10_win_probability_nn.svg) | MLP + LSTM recurrent network, 2,896 matches, 98.2% acc |
+| **11** | **Microservice Container & Cloud Infrastructure Architecture** | [`aura_diag11_microservice_cloud.svg`](aura_diag11_microservice_cloud.svg) | Cloudflare edge ingress, Kubernetes pods, GPU A10G, Redis |
+| **12** | **End-to-End Fan Journey State Progression** | [`aura_diag12_fan_journey.svg`](aura_diag12_fan_journey.svg) | Discovery, 9:16 micro-reels, tactical AI, pledge & badge unlock |
+| **13** | **End-to-End UI & Motion Animation Pipeline** | [`aura_diag13_motion_pipeline.svg`](aura_diag13_motion_pipeline.svg) | Framer Motion orchestrator, Three.js 60 FPS, CSS3 suite |
+| **14** | **Real-Time 3D Cricket Stadium WebGL Scene Graph** | [`aura_diag14_stadium_scenegraph.svg`](aura_diag14_stadium_scenegraph.svg) | Dubai International Stadium mesh, 4 cam modes, slerp |
+| **15** | **Live Tournament Marquee & Continuous Telemetry Roll Flow** | [`aura_diag15_marquee_telemetry.svg`](aura_diag15_marquee_telemetry.svg) | 28s hardware marquee, pause-on-hover, instant chip actions |
+| **16** | **Multilingual Commentary & Dancing Equalizer Wavebars** | [`aura_diag16_equalizer_commentary.svg`](aura_diag16_equalizer_commentary.svg) | 5 dancing wavebars, Web Speech API finite state machine |
+| **17** | **3D Ball Kinematics & Parabolic Flight Physics Vector** | [`aura_3d_ball_kinematics.svg`](aura_3d_ball_kinematics.svg) | Runge-Kutta ODE, Magnus effect, pitch restitution e=0.58 |
+| **18** | **3D Camera Projection & Frustum Transform Pipeline** | [`aura_diag18_camera_frustum.svg`](aura_diag18_camera_frustum.svg) | MVP matrix transformations, quaternion SLERP, NDC clip |
+| **19** | **3D Biomechanical Skeletal Animation & Bowler Run-Up Rig** | [`aura_diag19_skeletal_biomechanics.svg`](aura_diag19_skeletal_biomechanics.svg) | 17 skeletal keypoints, 360° windmill delivery, ICC 15° rule |
+| **20** | **3D WebGL Shader Pipeline & Stadium Lighting Architecture** | [`aura_diag20_shader_lighting.svg`](aura_diag20_shader_lighting.svg) | Vertex & PBR fragment shaders, ACES filmic, quad floodlights |
+
+
