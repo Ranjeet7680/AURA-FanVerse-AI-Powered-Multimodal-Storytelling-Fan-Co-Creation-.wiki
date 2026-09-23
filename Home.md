@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="aura_header_banner.svg" alt="AURA FanVerse Official Technical Wiki" width="100%" />
+</p>
+
 # 🏏 AURA FanVerse — Official Technical Wiki
 > **AI-Powered Multimodal Storytelling, Conversational Tactical Co-Piloting & Direct Athlete Empowerment**  
 > *Developed for the ICC Global Hackathon 2026 • Showcase: Dubai AI Festival (October 2026)*
