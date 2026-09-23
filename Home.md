@@ -72,3 +72,101 @@ graph TD
 | **Language Dialect Support** | **12+ Dialects** (Neural Audio Synthesis) | 2–3 Languages |
 | **Telemetry Tamper Rejection** | **100% cryptographic verification** (HMAC-SHA256) | Unencrypted plaintext JSON |
 | **Grassroots Micro-Funding** | **15% ring-fenced** for associate academies | 0% |
+
+---
+
+## ⚡ Live 60 FPS Animation & Motion Choreography Architecture
+
+<p align="center">
+  <img src="aura_animation_diagram.svg" alt="AURA FanVerse Architecture & Animation Engine" width="100%" />
+</p>
+
+AURA FanVerse incorporates a high-performance, GPU-accelerated motion stack combining **Three.js WebGL (60 FPS continuous physics rendering)**, **Framer Motion spring physics**, and **CSS3 hardware-composited keyframes**.
+
+Fans and judges can inspect the live interactive circuit diagram directly inside the application by clicking the **"Diagram ⚡"** button in the header console or accessing `http://localhost:5173/animation_diagram.html`.
+
+```mermaid
+flowchart TD
+    subgraph StadiumIngest["🏟️ Stadium Edge Sensors (120 FPS / 4K)"]
+        Cam4K["📡 4K RTSP Video Feed (Dubai Stadium)"]
+        HawkEye["⚡ Hawk-Eye Ball Tracking Radar"]
+        Acoustic["🏏 Micro-Acoustic Stump Impact Sensors"]
+    end
+
+    subgraph SecurityGate["🛡️ Cryptographic Telemetry Gateway"]
+        HMAC["🔐 HMAC-SHA256 Anti-Tamper Verification"]
+        WAF["🛑 LLM Prompt Injection & Guardrail Firewall"]
+        AuditLedger["📊 SOC Incident Ledger & Audit Trail"]
+    end
+
+    subgraph FastAPICore["⚙️ Enterprise Python FastAPI Core"]
+        PINN["🧠 PINN Physics Trajectory Engine (Runge-Kutta ODE)"]
+        VisionClass["🎯 Action Recognition Classifier (Sub-15ms Softmax)"]
+        RLAgent["🤖 Q-Learning Tactical Optimizer (MDP Bellman Policy)"]
+        SpeechTTS["🌐 Multilingual Web Speech & Audio Synthesizer"]
+    end
+
+    subgraph WebClientAnimation["📱 React 19 + Three.js 60 FPS Client Engine"]
+        subgraph CanvasWebGL["🎮 3D WebGL Canvas (Three.js)"]
+            OrbitCam["🎥 Dynamic Broadcast Camera Slerp"]
+            BowlingRig["🏃 4-Stage Bowler Run-Up & 360° Windmill Release"]
+            BattingActions["🏏 6 Articulated Batting Stances & Shots"]
+            StumpPhysics["💥 Cartwheeling Stumps & Flying Bails Physics"]
+        end
+        
+        subgraph MotionOrchestration["🎨 Framer Motion & CSS3 Keyframes"]
+            PageTransitions["🌀 280ms Cubic-Bezier View Transitions"]
+            Marquee["🔄 28s Infinite Live Telemetry Ribbon Roll"]
+            Equalizer["📊 5-Bar Responsive Audio Spectrum Waveforms"]
+            RadarSweep["🧭 360° Continuous Polar Radar Beam"]
+            ConfettiEngine["🎉 Procedural Canvas Confetti Bursts"]
+        end
+
+        subgraph MultilingualSynapse["🌐 6-Language Reactive Synapse"]
+            LangCtx["⚡ LanguageContext (Zero Latency Dispatch)"]
+            RTLFlip["↔️ Bidirectional RTL Layout (dir='rtl' for Arabic)"]
+            NativePill["💊 Bottom-Right Floating Glassmorphic Quick Switcher"]
+            LangCodes["🇮🇳 Telugu (te) • 🇮🇳 Hindi (hi) • 🇮🇳 Tamil (ta)<br/>🇬🇧 English (en) • 🇪🇸 Spanish (es) • 🇦🇪 Arabic (ar)"]
+        end
+    end
+
+    StadiumIngest -->|"Encrypted Streaming"| SecurityGate
+    SecurityGate -->|"Verified Telemetry"| FastAPICore
+    FastAPICore -->|"Real-Time WebSockets & JSON"| WebClientAnimation
+    LangCtx --> RTLFlip
+    LangCtx --> LangCodes
+    LangCtx --> NativePill
+```
+
+---
+
+## 🌐 Complete 60 FPS Visual Animation Choreography & Keyframe Timeline
+
+```mermaid
+sequenceDiagram
+    autonumber
+    actor Fan as 👤 Fan / Lorekeeper
+    participant Header as ⚡ 3D Header Console
+    participant Modal as 🖥️ Animation Diagram Modal
+    participant Engine as 🎮 WebGL 60FPS Engine
+    participant Synapse as 🌐 Language Synapse (6 Languages)
+    participant Speech as 🗣️ Web Speech Synthesis API
+
+    Fan->>Header: Clicks "Diagram ⚡" (or switches language to Telugu / Arabic)
+    Header->>Modal: Launches Framer Motion Modal (scale: 0.94 -> 1, opacity: 1)
+    Modal->>Engine: Embeds /animation_diagram.html (Live SVG circuits + Canvas particles)
+    
+    rect rgb(20, 10, 40)
+        Note over Engine: 60 FPS RAF Continuous Loop
+        Engine->>Engine: Calculates 40 canvas particle packets across 11 nodes
+        Engine->>Engine: Animates SVG gradient dash offsets (1.4s cycle)
+        Engine->>Engine: Renders 3D Dubai Stadium radar rings and pitch boundaries
+    end
+
+    Fan->>Header: Selects Language (e.g. Telugu 'te' / Arabic 'ar')
+    Header->>Synapse: Dispatches setLanguage('te' / 'ar')
+    Synapse->>Header: Inverts layout to RTL (if Arabic) / Loads authentic Telugu dictionary
+    Synapse->>Speech: Initializes voice engine with BCP 47 code ('te-IN' / 'ar-SA')
+    Synapse->>Fan: Renders Floating Confirmation Toast ("Language Synced: తెలుగు")
+```
+

@@ -76,13 +76,48 @@ sequenceDiagram
         LangSelect->>NeuralTTS: Synthesize English (en-US / en-IN)
     and Hindi Synthesis
         LangSelect->>NeuralTTS: Synthesize Hindi (hi-IN)
+    and Telugu Synthesis
+        LangSelect->>NeuralTTS: Synthesize Telugu (te-IN)
+    and Tamil Synthesis
+        LangSelect->>NeuralTTS: Synthesize Tamil (ta-IN)
     and Spanish Synthesis
         LangSelect->>NeuralTTS: Synthesize Español (es-ES)
     and Arabic Synthesis
         LangSelect->>NeuralTTS: Synthesize العربية (ar-SA)
-    and Tamil Synthesis
-        LangSelect->>NeuralTTS: Synthesize தமிழ் (ta-IN)
     end
     
     NeuralTTS-->>AudioStream: Synchronize with 9:16 Video Millisecond Timestamps
 ```
+
+---
+
+## 🏃 3D Biomechanical Skeletal Animation & Bowler Run-Up Rig
+
+```mermaid
+flowchart TD
+    subgraph SkeletonRig["🦴 3D BIOMECHANICAL SKELETAL HIERARCHY"]
+        Hips["Root Pelvis (Hips Pivot: x=0, y=1.05m)"]
+        Spine["Spine & Thorax Column (Rotational Flexion ±12°)"]
+        ShoulderGirdle["Clavicle & Shoulder Girdle"]
+        BowlingArm["Bowling Arm (Rotational Circumduction 360°)"]
+        ElbowWrist["Elbow (15° Extension Rule) & Seam Release Wrist"]
+        LegStride["Femur, Tibia & Ankle Stride Delivery Ring"]
+    end
+
+    subgraph RunUpKinematics["🏃 RUN-UP VELOCITY ACCUMULATION"]
+        Approach["Approach Stride: 7-Step Exponential Run-Up Acceleration (v = 0 → 6.2 m/s)"]
+        BackfootImpact["Back-Foot Impact: Kinetic Chain Energy Transfer"]
+        FrontFootStrike["Front-Foot Plant: Ground Reaction Force Vector (F_GRF = 4.8x Body Weight)"]
+        HighArmRelease["High-Arm Release Point: 2.15m - 2.45m Above Pitch Plane"]
+    end
+
+    subgraph ThreeAnimation["🎮 THREE.JS WEBGL BONE MATRIX UPDATES"]
+        QuaternionRotation["Bone.quaternion.slerp(targetQuat, delta * speed)"]
+        PositionDelta["Group.position.z += runUpSpeed * delta"]
+        ShadowUpdate["Dynamic Shadow Casting PCFSoftShadowMap at 60 FPS"]
+    end
+
+    SkeletonRig --> RunUpKinematics
+    RunUpKinematics --> ThreeAnimation
+```
+
