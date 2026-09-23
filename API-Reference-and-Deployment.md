@@ -61,3 +61,45 @@ cd prototype
 npm install
 npm run dev
 ```
+
+---
+
+## 📦 Multi-Ecosystem Package Registry (GitHub Packages)
+
+AURA FanVerse publishes multi-language client SDKs and OCI container images via **GitHub Packages**:
+
+| Ecosystem | Registry Target | Package Identifier | Purpose |
+|---|---|---|---|
+| 🐳 **Containers** | GitHub Container Registry (`ghcr.io`) | `ghcr.io/ranjeet7680/aura-fanverse:latest` | Fullstack Production Image (React 19 + FastAPI) |
+| 📦 **npm** | GitHub npm Registry (`npm.pkg.github.com`) | `@ranjeet7680/aura-fanverse-client` | TypeScript / JavaScript Web & Node SDK |
+| 🔷 **NuGet** | GitHub NuGet Registry (`nuget.pkg.github.com`)| `AuraFanVerse.Client` | .NET 8 / C# Client Library |
+| ☕ **Apache Maven** | GitHub Maven Registry (`maven.pkg.github.com`)| `io.auraverse:aura-fanverse-client:5.2.0` | Java 17+ Enterprise Client |
+| 💎 **RubyGems** | GitHub RubyGems Registry | `aura_fanverse` | Ruby Service Integration Gem |
+
+### Quick Installation Across Ecosystems:
+
+* **🐳 Docker / Containers**:
+  ```bash
+  docker pull ghcr.io/ranjeet7680/aura-fanverse:latest
+  ```
+* **📦 npm (Node.js / TypeScript)**:
+  ```bash
+  npm install @ranjeet7680/aura-fanverse-client
+  ```
+* **🔷 NuGet (.NET / C#)**:
+  ```bash
+  dotnet add package AuraFanVerse.Client --version 5.2.0
+  ```
+* **☕ Apache Maven (Java)**:
+  ```xml
+  <dependency>
+    <groupId>io.auraverse</groupId>
+    <artifactId>aura-fanverse-client</artifactId>
+    <version>5.2.0</version>
+  </dependency>
+  ```
+* **💎 RubyGems (Ruby)**:
+  ```bash
+  gem install aura_fanverse --source "https://rubygems.pkg.github.com/Ranjeet7680"
+  ```
+
